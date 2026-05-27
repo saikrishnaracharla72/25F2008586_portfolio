@@ -1,8 +1,8 @@
 # Personal Portfolio Website
 ## Student Details
-Name: YOUR_NAME
-Roll Number: YOUR_ROLLNUMBER
-Email: YOUR_IITM_EMAIL
+Name: RACHARLA BABA VENKATA SAIKRISHNA
+Roll Number: 25F2008586
+Email:25f2008586@ds.study.iitm.ac.in
 ---
 ## About Project
 This project is created as part of the Git & GitHub Workshop.
